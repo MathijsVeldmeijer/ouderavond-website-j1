@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" type="image/x-icon" href="favicon-32x32.png" />
+</head>
+
+<body>
+  <nav>
+    <a href="Index.html"> <img src="./download.png" id="logo" /> </a>
+    <ul class="Btns">
+      <li class="DropdownM1">
+        <a href="#" class="DropButton1">Opleidingen</a>
+      <div class="Dropdown-content">
+        <a href="Overonzeopleding.html" >Over onze opleiding </a>
+        <a href="Voortgangscriteria.html"> Voortgangscriteria </a>
+        <a href="Keuzedelen.html" >Keuzedelen</a>
+      </li>
+      </div>
+      <li class="DropdownM1">
+        <a href="#" class="DropButton1">Studeren bij ons</a>
+      <div class="Dropdown-content">
+        <a href="Onderwijstijd.html" > Rooster/Onderwijstijd </a>
+        <a href="Leermiddelen.html" >Leermiddelen</a>
+        <a href="Studieresultaten.html" >Studieresultaten</a>
+      </li>
+      </div>
+      <li class="DropdownM1">
+        <a href="#" class="DropButton1">belangrijke zaken</a>
+      <div class="Dropdown-content">
+        <a href="BPVStage.html" > BPV </a>
+        <a href="BSA.html"> BSA </a>
+        <a href="Examens.html" > Examens </a>
+      </li>
+      </div>
+        <li><a href="Regels.html">Regels/afspraken</a></li>
+        <li class="DropdownM1">
+          <a href="#" class="DropButton1">Contact</a>
+        <div class="Dropdown-content">
+          <a href="Overons.html" > Over ons </a>
+          <a href="Klachten.html"> Klacht indienen </a>
+          <a href="ContactgegevensSchool.html" > Neem contact op </a>
+        </li>
+        </div>
+    </ul>
+  </nav>
+  <main class="MainboxCon">
+    <header class="ConTitle">
+      <h1> Contact </h1>
+      <p> Neem contact met ons op: </p>
+    </header>
+    <section class="SectionSchoolData">
+        <div class="LocatiePart">
+    <form action="Formulierverzonden.html" method="post">
+        <label for="fname">Naam:</label>
+        <input type="text" name="firstname"  pattern="[a-z A-Z]*" required>
+    
+        <label for="fname">Achternaam:</label>
+        <input type="text" name="achtername"  pattern="[a-z A-Z]*" required>
+
+        <label for="lname">E-mailadres:
+        <input type="email" name="lastname" required></label>
+
+        <label for="phone">Telefoon nummer:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]*">
+
+        <label for="geslacht">Geslacht: </label>
+        <select name="geslacht" required>
+          <option value="man">Man</option>
+          <option value="vrouw">Vrouw</option>
+        </select>
+
+        <label for="klas">Klas:</label>
+        <select name="klas" required>
+          <option value="1a">SOD1A</option>
+          <option value="1b">SOD1B</option>
+          <option value="1c">SOD1C</option>
+        </select>
+
+        <label for="subject">Bericht:</label>
+        <textarea id="subject" name="subject" style="height:200px" required></textarea>
+
+      <h2>Geef onze website een rating!</h2>
+          <input class="rating" max="5" step="1" type="range" value="0">
+          <br>
+          <br>
+        <input type="submit" value="Submit">
+        <input value="Reset" type="reset">
+  </form>
+  </div>
+      </section>
+</body>
+</html>

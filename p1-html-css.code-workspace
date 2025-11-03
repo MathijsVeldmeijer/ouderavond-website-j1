@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "../p1-html-css"
+	},
+	{
+		"path": "."
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "p1-project-ouderavond-mohamed-mathijs"
+  }
+}
